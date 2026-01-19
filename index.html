@@ -1,0 +1,1910 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>전국 차박 & 낚시 명당 지도 (주차장/화장실 완비)</title>
+    <style>
+        body { font-family: 'Apple SD Gothic Neo', sans-serif; background-color: #f4f6f8; margin: 0; padding: 20px; color: #333; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; }
+        
+        /* 검색창 스타일 */
+        .search-box { width: 100%; padding: 15px; border: 2px solid #3498db; border-radius: 30px; font-size: 16px; margin-bottom: 30px; box-sizing: border-box; outline: none; }
+        
+        /* 지역별 섹션 스타일 */
+        .region-section { background: white; border-radius: 15px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .region-title { font-size: 1.2rem; font-weight: bold; color: #3498db; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 15px; }
+        
+        /* 링크 리스트 스타일 */
+        .spot-list { list-style: none; padding: 0; margin: 0; }
+        .spot-item { margin-bottom: 12px; border-bottom: 1px dashed #eee; padding-bottom: 12px; }
+        .spot-item:last-child { border-bottom: none; }
+        
+        a { text-decoration: none; color: #333; display: block; }
+        a:hover .spot-name { color: #e67e22; }
+        
+        .spot-name { font-weight: bold; font-size: 1.05rem; display: block; margin-bottom: 4px; }
+        .spot-info { font-size: 0.85rem; color: #666; }
+        .badge-free { color: #27ae60; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎣 전국 차박 낚시터 대동여지도</h1>
+        <p style="text-align:center; color:#666; margin-bottom:20px;">주차장과 화장실이 확보된 261개 알짜 포인트</p>
+        
+        <input type="text" id="searchInput" class="search-box" placeholder="지역명(예: 군산) 또는 어종(예: 붕어)을 검색해보세요..." onkeyup="filterList()">
+
+        <div id="listContainer">
+<div class="region-section"><div class="region-title">강원특별자치도 (8곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="강원특별자치도_춘천시_은행나무하우스낚시터_차박_낚시.html">
+                <span class="spot-name">은행나무하우스낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+향어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="강원특별자치도_춘천시_춘천실내낚시터_차박_낚시.html">
+                <span class="spot-name">춘천실내낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 향어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="강원특별자치도_춘천시_하늘낚시공원낚시터_차박_낚시.html">
+                <span class="spot-name">하늘낚시공원낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="강원특별자치도_원주시_신선낚시터_차박_낚시.html">
+                <span class="spot-name">신선낚시터</span>
+                <span class="spot-info"><span>[]</span> 향어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="강원특별자치도_원주시_호저낚시터_차박_낚시.html">
+                <span class="spot-name">호저낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+향어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="강원특별자치도_원주시_송어축제_차박_낚시.html">
+                <span class="spot-name">송어축제</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 송어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="강원특별자치도_태백시_금천가든낚시터_차박_낚시.html">
+                <span class="spot-name">금천가든낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류, 이스라엘잉어, 잉어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="강원특별자치도_영월군_연당낚시터_차박_낚시.html">
+                <span class="spot-name">연당낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">경기도 (71곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="경기도_수원시_수원실내낚시터_차박_낚시.html">
+                <span class="spot-name">수원실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 잉어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_수원시_도심어부_차박_낚시.html">
+                <span class="spot-name">도심어부</span>
+                <span class="spot-info"><span>[유료]</span> 가재류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_의정부시_가자실내낚시터_차박_낚시.html">
+                <span class="spot-name">가자실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 잉어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_의정부시_또또와_실내낚시카페_차박_낚시.html">
+                <span class="spot-name">또또와 실내낚시카페</span>
+                <span class="spot-info"><span>[유료]</span> 잉어류+메기류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_부천시_아마존실내낚시터_차박_낚시.html">
+                <span class="spot-name">아마존실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 붕어, 비단잉어, 송어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_광명시_못난이샤크_실내바다낚시터_차박_낚시.html">
+                <span class="spot-name">못난이샤크 실내바다낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 잉어+붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_평택시_안중락실내바다낚시터_차박_낚시.html">
+                <span class="spot-name">안중락실내바다낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭, 강도다리, 감성돔 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_평택시_덕목리205낚시터_차박_낚시.html">
+                <span class="spot-name">덕목리205낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_평택시_고현낚시터_차박_낚시.html">
+                <span class="spot-name">고현낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_평택시_낚시_훈련소_차박_낚시.html">
+                <span class="spot-name">낚시 훈련소</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 잉어, 향어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_우리실내낚시터_차박_낚시.html">
+                <span class="spot-name">우리실내낚시터</span>
+                <span class="spot-info"><span>[]</span> 잉어+향어+붕어+메기 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_어심바다낚시터_차박_낚시.html">
+                <span class="spot-name">어심바다낚시터</span>
+                <span class="spot-info"><span>[]</span> 참돔+감성돔+우럭+도다리 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_낚시존낚시카페_차박_낚시.html">
+                <span class="spot-name">낚시존낚시카페</span>
+                <span class="spot-info"><span>[]</span> 잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_놀러와실내낚시카페_차박_낚시.html">
+                <span class="spot-name">놀러와실내낚시카페</span>
+                <span class="spot-info"><span>[]</span> 잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_대부도바다낚시터_차박_낚시.html">
+                <span class="spot-name">대부도바다낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭+참돔+농어+점성어등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_조부장바다낚시터_차박_낚시.html">
+                <span class="spot-name">조부장바다낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭+돔종류+광어+랍스터 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_독도바다낚시터_차박_낚시.html">
+                <span class="spot-name">독도바다낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭+참돔+점성어+농어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_해솔바다낚시터_차박_낚시.html">
+                <span class="spot-name">해솔바다낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭+참돔+점성어+농어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_북동낚시터_차박_낚시.html">
+                <span class="spot-name">북동낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안산시_꾼낚시카페_차박_낚시.html">
+                <span class="spot-name">꾼낚시카페</span>
+                <span class="spot-info"><span>[]</span> 민물고기</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_고양시_퐁퐁실내낚시터_차박_낚시.html">
+                <span class="spot-name">퐁퐁실내낚시터</span>
+                <span class="spot-info"><span>[혼합]</span> 잉어+붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_남양주시_헤라낚시터_차박_낚시.html">
+                <span class="spot-name">헤라낚시터</span>
+                <span class="spot-info"><span>[]</span> -</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_남양주시_늘푸른낚시터_차박_낚시.html">
+                <span class="spot-name">늘푸른낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> -</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_오산시_수원_드림바다_실내_낚시터_차박_낚시.html">
+                <span class="spot-name">수원 드림바다 실내 낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 돔+매가리+민어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_오산시_삼미낚시터_차박_낚시.html">
+                <span class="spot-name">삼미낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 붕어,잉어,향어,메기</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_칠리제_낚시터_차박_낚시.html">
+                <span class="spot-name">칠리제 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_산정_낚시터_차박_낚시.html">
+                <span class="spot-name">산정 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_신천자연_낚시터_차박_낚시.html">
+                <span class="spot-name">신천자연 낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_청용_낚시터_차박_낚시.html">
+                <span class="spot-name">청용 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_샘골_낚시터_차박_낚시.html">
+                <span class="spot-name">샘골 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_시흥드림바다_낚시터_차박_낚시.html">
+                <span class="spot-name">시흥드림바다 낚시터</span>
+                <span class="spot-info"><span>[]</span> 광어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_약수_낚시터_차박_낚시.html">
+                <span class="spot-name">약수 낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_한탄강_낚시터_차박_낚시.html">
+                <span class="spot-name">한탄강 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_쉼터_낚시터_차박_낚시.html">
+                <span class="spot-name">쉼터 낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_능곡_낚시터_차박_낚시.html">
+                <span class="spot-name">능곡 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_시흥시_계수_낚시터_차박_낚시.html">
+                <span class="spot-name">계수 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_용인시_사계절_차박_낚시.html">
+                <span class="spot-name">사계절</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_용인시_죠스실내낚시터_차박_낚시.html">
+                <span class="spot-name">죠스실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 잉어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_용인시_사계절낚시터_차박_낚시.html">
+                <span class="spot-name">사계절낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_파주시_임진리낚시터_차박_낚시.html">
+                <span class="spot-name">임진리낚시터</span>
+                <span class="spot-info"><span>[]</span> 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_파주시_썸피싱카페_차박_낚시.html">
+                <span class="spot-name">썸피싱카페</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안성시_동신곡_차박_낚시.html">
+                <span class="spot-name">동신곡</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안성시_꼴미_차박_낚시.html">
+                <span class="spot-name">꼴미</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안성시_거청_차박_낚시.html">
+                <span class="spot-name">거청</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안성시_연못_차박_낚시.html">
+                <span class="spot-name">연못</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안성시_금광호수_차박_낚시.html">
+                <span class="spot-name">금광호수</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_안성시_장광_차박_낚시.html">
+                <span class="spot-name">장광</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_김포시_나까보까_낚시터_차박_낚시.html">
+                <span class="spot-name">나까보까 낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 붕어, 잉어, 기타어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_김포시_그린낚시터_차박_낚시.html">
+                <span class="spot-name">그린낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어, 기타어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_연천군_양원리낚시터_차박_낚시.html">
+                <span class="spot-name">양원리낚시터</span>
+                <span class="spot-info"><span>[]</span> 메기</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_연천군_백학낚시터_차박_낚시.html">
+                <span class="spot-name">백학낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_죠스실내낚시카페_차박_낚시.html">
+                <span class="spot-name">죠스실내낚시카페</span>
+                <span class="spot-info"><span>[유료]</span> 돔류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_웃골낚시터_차박_낚시.html">
+                <span class="spot-name">웃골낚시터</span>
+                <span class="spot-info"><span>[혼합]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_도깨비낚시터_차박_낚시.html">
+                <span class="spot-name">도깨비낚시터</span>
+                <span class="spot-info"><span>[]</span> 돔류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_국화리해상좌대낚시터_차박_낚시.html">
+                <span class="spot-name">국화리해상좌대낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_청춘낚시터_차박_낚시.html">
+                <span class="spot-name">청춘낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_용주골낚시터_차박_낚시.html">
+                <span class="spot-name">용주골낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_송산_낚시캠프_차박_낚시.html">
+                <span class="spot-name">송산 낚시캠프</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_관리낚시터_차박_낚시.html">
+                <span class="spot-name">관리낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_형제수산낚시터_차박_낚시.html">
+                <span class="spot-name">형제수산낚시터</span>
+                <span class="spot-info"><span>[]</span> 장어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_스타바다좌대낚시터_차박_낚시.html">
+                <span class="spot-name">스타바다좌대낚시터</span>
+                <span class="spot-info"><span>[]</span> 돔류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_새봉낚시터_차박_낚시.html">
+                <span class="spot-name">새봉낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_화성대어낚시터_차박_낚시.html">
+                <span class="spot-name">화성대어낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_송라손맛터_차박_낚시.html">
+                <span class="spot-name">송라손맛터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_덕우낚시터_차박_낚시.html">
+                <span class="spot-name">덕우낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_화성시_시화힐링낚시터_차박_낚시.html">
+                <span class="spot-name">시화힐링낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 돔류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_양주시_은현피싱타운_차박_낚시.html">
+                <span class="spot-name">은현피싱타운</span>
+                <span class="spot-info"><span>[혼합]</span> 붕어,잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_양주시_장자원낚시터_차박_낚시.html">
+                <span class="spot-name">장자원낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어,잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_양주시_송추낚시터_차박_낚시.html">
+                <span class="spot-name">송추낚시터</span>
+                <span class="spot-info"><span>[혼합]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_포천시_내촌_차박_낚시.html">
+                <span class="spot-name">내촌</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경기도_여주시_오산낚시터_차박_낚시.html">
+                <span class="spot-name">오산낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">경남 (1곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="경남_창녕군_니모실내낚시카페_차박_낚시.html">
+                <span class="spot-name">니모실내낚시카페</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 잉어+붕어+향어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">경상남도 (12곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="경상남도_통영시_용머리낚시터_차박_낚시.html">
+                <span class="spot-name">용머리낚시터</span>
+                <span class="spot-info"><span>[]</span> 해수어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_통영시_유동낚시터_차박_낚시.html">
+                <span class="spot-name">유동낚시터</span>
+                <span class="spot-info"><span>[]</span> 해수어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_사천시_산분령_유료_낚시터_차박_낚시.html">
+                <span class="spot-name">산분령 유료 낚시터</span>
+                <span class="spot-info"><span>[]</span> 감성동+볼락+도다리+노래미+잡어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_사천시_대포황토펜션_낚시터_차박_낚시.html">
+                <span class="spot-name">대포황토펜션 낚시터</span>
+                <span class="spot-info"><span>[]</span> 문어+볼락+잡어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_사천시_황금빛노을바다_낚시터_2호_차박_낚시.html">
+                <span class="spot-name">황금빛노을바다 낚시터 2호</span>
+                <span class="spot-info"><span>[]</span> 문어+볼락+잡어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_사천시_황금빛노을바다_낚시터_차박_낚시.html">
+                <span class="spot-name">황금빛노을바다 낚시터</span>
+                <span class="spot-info"><span>[]</span> 문어+볼락+잡어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_사천시_저도_유료낚시터_차박_낚시.html">
+                <span class="spot-name">저도 유료낚시터</span>
+                <span class="spot-info"><span>[]</span> 문어+볼락+잡어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_김해시_다낚아_낚시터_차박_낚시.html">
+                <span class="spot-name">다낚아 낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 잉어+붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_남해군_사항어촌계_낚시터_차박_낚시.html">
+                <span class="spot-name">사항어촌계 낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 감성돔+볼락+문어+도다리</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_남해군_설리바다낚시터_차박_낚시.html">
+                <span class="spot-name">설리바다낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 참돔+볼락</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_남해군_설리_낚시터_차박_낚시.html">
+                <span class="spot-name">설리 낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 감성돔+볼락+문어+도다리</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상남도_하동군_송문유료낚시터_차박_낚시.html">
+                <span class="spot-name">송문유료낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 해면어류</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">경상북도 (10곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="경상북도_경주시_덕방낚시터_차박_낚시.html">
+                <span class="spot-name">덕방낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상북도_김천시_아포과수원낚시터_차박_낚시.html">
+                <span class="spot-name">아포과수원낚시터</span>
+                <span class="spot-info"><span>[]</span> 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상북도_김천시_배시네낚시터_차박_낚시.html">
+                <span class="spot-name">배시네낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상북도_구미시_신동지낚시터_차박_낚시.html">
+                <span class="spot-name">신동지낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상북도_구미시_물만난고기_차박_낚시.html">
+                <span class="spot-name">물만난고기</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 메기+송어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상북도_문경시_우지낚시터_차박_낚시.html">
+                <span class="spot-name">우지낚시터</span>
+                <span class="spot-info"><span>[]</span> 메기</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상북도_문경시_역돔낚시터_차박_낚시.html">
+                <span class="spot-name">역돔낚시터</span>
+                <span class="spot-info"><span>[]</span> 틸리피아</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상북도_경산시_평사낚시터_차박_낚시.html">
+                <span class="spot-name">평사낚시터</span>
+                <span class="spot-info"><span>[]</span> 잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상북도_칠곡군_강태공낚시터_차박_낚시.html">
+                <span class="spot-name">강태공낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어,잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="경상북도_칠곡군_호암지낚시터_차박_낚시.html">
+                <span class="spot-name">호암지낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 잉어+붕어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">광주광역시 (4곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="광주광역시_동구_피싱카페낚시터_차박_낚시.html">
+                <span class="spot-name">피싱카페낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="광주광역시_동구_붕어의_신_실내낚시터_차박_낚시.html">
+                <span class="spot-name">붕어의 신 실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="광주광역시_서구_상무낚시터_차박_낚시.html">
+                <span class="spot-name">상무낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="광주광역시_광산구_신가리낚시터_차박_낚시.html">
+                <span class="spot-name">신가리낚시터</span>
+                <span class="spot-info"><span>[]</span> 잉어류</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">대구광역시 (6곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="대구광역시_북구_동화낚시터_차박_낚시.html">
+                <span class="spot-name">동화낚시터</span>
+                <span class="spot-info"><span>[]</span> 잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="대구광역시_북구_낭만물고기실내바다낚시터_차박_낚시.html">
+                <span class="spot-name">낭만물고기실내바다낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 참돔+우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="대구광역시_북구_눈큰실내낚시터_차박_낚시.html">
+                <span class="spot-name">눈큰실내낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="대구광역시_달성군_구지실내바다낚시터_차박_낚시.html">
+                <span class="spot-name">구지실내바다낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭+참돔</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="대구광역시_달성군_대평낚시터_차박_낚시.html">
+                <span class="spot-name">대평낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="대구광역시_달성군_가곡낚시터_차박_낚시.html">
+                <span class="spot-name">가곡낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">대전 (1곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="대전_중구_물만난고기_차박_낚시.html">
+                <span class="spot-name">물만난고기</span>
+                <span class="spot-info"><span>[유료]</span> 붕어 등</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">대전광역시 (5곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="대전광역시_중구_물만난고기_차박_낚시.html">
+                <span class="spot-name">물만난고기</span>
+                <span class="spot-info"><span>[유료]</span> 붕어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="대전광역시_중구_물만난고기_차박_낚시.html">
+                <span class="spot-name">물만난고기</span>
+                <span class="spot-info"><span>[유료]</span> 붕어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="대전광역시_중구_물만난고기_차박_낚시.html">
+                <span class="spot-name">물만난고기</span>
+                <span class="spot-info"><span>[유료]</span> 붕어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="대전광역시_중구_물만난고기_차박_낚시.html">
+                <span class="spot-name">물만난고기</span>
+                <span class="spot-info"><span>[유료]</span> 붕어 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="대전광역시_서구_Love낚시카페_차박_낚시.html">
+                <span class="spot-name">Love낚시카페</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">부산광역시 (6곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="부산광역시_영도구_동삼어촌계_유어장_낚시터_차박_낚시.html">
+                <span class="spot-name">동삼어촌계 유어장 낚시터</span>
+                <span class="spot-info"><span>[]</span> 도다리, 볼락류 등 기타해면어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="부산광역시_북구_부산실내바다낚시터_차박_낚시.html">
+                <span class="spot-name">부산실내바다낚시터</span>
+                <span class="spot-info"><span>[]</span> 바다랍스터,능성어,돌돔,참돔 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="부산광역시_강서구_천성낚시터_차박_낚시.html">
+                <span class="spot-name">천성낚시터</span>
+                <span class="spot-info"><span>[]</span> 해면어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="부산광역시_강서구_제일낚시터_차박_낚시.html">
+                <span class="spot-name">제일낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="부산광역시_기장군_이오피쉬_차박_낚시.html">
+                <span class="spot-name">이오피쉬</span>
+                <span class="spot-info"><span>[]</span> 우럭, 참돔 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="부산광역시_기장군_대원관광농원_차박_낚시.html">
+                <span class="spot-name">대원관광농원</span>
+                <span class="spot-info"><span>[]</span> 잉어,붕어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">서울특별시 (2곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="서울특별시_종로구_가자실내낚시카페_대학로점_차박_낚시.html">
+                <span class="spot-name">가자실내낚시카페 대학로점</span>
+                <span class="spot-info"><span>[유료]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="서울특별시_종로구_착한붕어_낚시카페_차박_낚시.html">
+                <span class="spot-name">착한붕어 낚시카페</span>
+                <span class="spot-info"><span>[유료]</span> 붕어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">세종시 (1곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="세종시_조치원읍_잡아잡아낚시카페_차박_낚시.html">
+                <span class="spot-name">잡아잡아낚시카페</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 기타</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">울산광역시 (4곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="울산광역시_중구_낚시의_신_차박_낚시.html">
+                <span class="spot-name">낚시의 신</span>
+                <span class="spot-info"><span>[유료]</span> 향어, 잉어, 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="울산광역시_동구_해적바다실내낚시터_차박_낚시.html">
+                <span class="spot-name">해적바다실내낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 참돔, 점성어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="울산광역시_북구_당사해양낚시공원_차박_낚시.html">
+                <span class="spot-name">당사해양낚시공원</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 볼락, 우럭, 쏨뱅이, 전갱이 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="울산광역시_울주군_원실내낚시터_차박_낚시.html">
+                <span class="spot-name">원실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 잉어+붕어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">인천광역시 (17곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="인천광역시_중구_포인트실내낚시카페낚시터_차박_낚시.html">
+                <span class="spot-name">포인트실내낚시카페낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 잉어+붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_미추홀구_주주실내낚시클럽_차박_낚시.html">
+                <span class="spot-name">주주실내낚시클럽</span>
+                <span class="spot-info"><span>[유료]</span> 잉어+붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_미추홀구_도시어부낚시카페_차박_낚시.html">
+                <span class="spot-name">도시어부낚시카페</span>
+                <span class="spot-info"><span>[유료]</span> 잉어+붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_남동구_또와또_실내낚시터_차박_낚시.html">
+                <span class="spot-name">또와또 실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_남동구_어썸_실내낚시카페_차박_낚시.html">
+                <span class="spot-name">어썸 실내낚시카페</span>
+                <span class="spot-info"><span>[유료]</span> 잉어+붕어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_남동구_얼빵_낚시카페_차박_낚시.html">
+                <span class="spot-name">얼빵 낚시카페</span>
+                <span class="spot-info"><span>[유료]</span> 잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_남동구_놀러와_실내낚시터_차박_낚시.html">
+                <span class="spot-name">놀러와 실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_남동구_파도바다_실내낚시터_차박_낚시.html">
+                <span class="spot-name">파도바다 실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 우럭+방어+도다리+참돔</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_남동구_소래바다낚시터_차박_낚시.html">
+                <span class="spot-name">소래바다낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭+감성돔+돗돔+능성어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_남동구_남촌낚시터_차박_낚시.html">
+                <span class="spot-name">남촌낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_계양구_DMZ실내낚시터_차박_낚시.html">
+                <span class="spot-name">DMZ실내낚시터</span>
+                <span class="spot-info"><span>[유료]</span> 잉어, 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_강화군_국화낚시터_차박_낚시.html">
+                <span class="spot-name">국화낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_강화군_강화선두바다낚시터_차박_낚시.html">
+                <span class="spot-name">강화선두바다낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭+광어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_강화군_어류정낚시터_차박_낚시.html">
+                <span class="spot-name">어류정낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_강화군_황산초지사계절바다낚시터_차박_낚시.html">
+                <span class="spot-name">황산초지사계절바다낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭+광어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_강화군_동검낚시터_차박_낚시.html">
+                <span class="spot-name">동검낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭+광어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="인천광역시_강화군_황청낚시터_차박_낚시.html">
+                <span class="spot-name">황청낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">전국 (34곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="전국_어딘가_무태낚시터_차박_낚시.html">
+                <span class="spot-name">무태낚시터</span>
+                <span class="spot-info"><span>[]</span> 잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_남동지낚시터_차박_낚시.html">
+                <span class="spot-name">남동지낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_원동낚시터_차박_낚시.html">
+                <span class="spot-name">원동낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_신원낚시터_차박_낚시.html">
+                <span class="spot-name">신원낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_사계절_차박_낚시.html">
+                <span class="spot-name">사계절</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_이천_락_실내바다낚시터_차박_낚시.html">
+                <span class="spot-name">이천 락 실내바다낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_물고기마을_차박_낚시.html">
+                <span class="spot-name">물고기마을</span>
+                <span class="spot-info"><span>[]</span> 향어, 메기, 장어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_돌모루낚시터_차박_낚시.html">
+                <span class="spot-name">돌모루낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+향어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_탑전낚시터_차박_낚시.html">
+                <span class="spot-name">탑전낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_물태리낚시터_차박_낚시.html">
+                <span class="spot-name">물태리낚시터</span>
+                <span class="spot-info"><span>[]</span> 향어+붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_문광_차박_낚시.html">
+                <span class="spot-name">문광</span>
+                <span class="spot-info"><span>[]</span> 잉어+붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_경천_낚시터_차박_낚시.html">
+                <span class="spot-name">경천 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_중흥_낚시터_차박_낚시.html">
+                <span class="spot-name">중흥 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_능애_낚시터_차박_낚시.html">
+                <span class="spot-name">능애 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_중흥_낚시터_차박_낚시.html">
+                <span class="spot-name">중흥 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_능애_낚시터_차박_낚시.html">
+                <span class="spot-name">능애 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_경천_낚시터_차박_낚시.html">
+                <span class="spot-name">경천 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_경천_낚시터_차박_낚시.html">
+                <span class="spot-name">경천 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_경천_낚시터_차박_낚시.html">
+                <span class="spot-name">경천 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_계룡_낚시터_차박_낚시.html">
+                <span class="spot-name">계룡 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_중흥_낚시터_차박_낚시.html">
+                <span class="spot-name">중흥 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_계룡_낚시터_차박_낚시.html">
+                <span class="spot-name">계룡 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_능애_낚시터_차박_낚시.html">
+                <span class="spot-name">능애 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_중흥_낚시터_차박_낚시.html">
+                <span class="spot-name">중흥 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_계룡_낚시터_차박_낚시.html">
+                <span class="spot-name">계룡 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_행복_낚시터_차박_낚시.html">
+                <span class="spot-name">행복 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_행복_낚시터_차박_낚시.html">
+                <span class="spot-name">행복 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_능애_낚시터_차박_낚시.html">
+                <span class="spot-name">능애 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_행복_낚시터_차박_낚시.html">
+                <span class="spot-name">행복 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_행복_낚시터_차박_낚시.html">
+                <span class="spot-name">행복 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_계룡_낚시터_차박_낚시.html">
+                <span class="spot-name">계룡 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어, 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_자연을닮은사람들_차박_낚시.html">
+                <span class="spot-name">자연을닮은사람들</span>
+                <span class="spot-info"><span>[]</span> 향어류, 잉어류, 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_자연을닮은사람들_차박_낚시.html">
+                <span class="spot-name">자연을닮은사람들</span>
+                <span class="spot-info"><span>[]</span> 향어류, 잉어류, 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전국_어딘가_일영낚시터_차박_낚시.html">
+                <span class="spot-name">일영낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어,잉어</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">전라남도 (2곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="전라남도_장성군_황룡강낚시터_차박_낚시.html">
+                <span class="spot-name">황룡강낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전라남도_신안군_신안낚시터_차박_낚시.html">
+                <span class="spot-name">신안낚시터</span>
+                <span class="spot-info"><span>[]</span> 돔, 장어 등</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">전북특별자치도 (4곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="전북특별자치도_전주시_자바라_차박_낚시.html">
+                <span class="spot-name">자바라</span>
+                <span class="spot-info"><span>[]</span> 잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전북특별자치도_군산시_신시도_유료낚시터_차박_낚시.html">
+                <span class="spot-name">신시도 유료낚시터</span>
+                <span class="spot-info"><span>[]</span> 우럭+도미 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전북특별자치도_임실군_호암낚시터_차박_낚시.html">
+                <span class="spot-name">호암낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류, 잉어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="전북특별자치도_임실군_호암낚시터_차박_낚시.html">
+                <span class="spot-name">호암낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류, 잉어류</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">충남 (1곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="충남_아산시_낭만물고기실내낚시카페_차박_낚시.html">
+                <span class="spot-name">낭만물고기실내낚시카페</span>
+                <span class="spot-info"><span>[유료]</span> 메기,잉어,향어 등</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">충청남도 (57곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="충청남도_천안시_방축낚시터_차박_낚시.html">
+                <span class="spot-name">방축낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_보령시_원산도_선촌_해양낚시터_차박_낚시.html">
+                <span class="spot-name">원산도 선촌 해양낚시터</span>
+                <span class="spot-info"><span>[]</span> 조피볼락, 주꾸미</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_서산시_김선장낚시터_차박_낚시.html">
+                <span class="spot-name">김선장낚시터</span>
+                <span class="spot-info"><span>[]</span> 조피볼락+숭어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_서산시_만석낚시터_차박_낚시.html">
+                <span class="spot-name">만석낚시터</span>
+                <span class="spot-info"><span>[]</span> 조피볼락+숭어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_서산시_우리낚시터_차박_낚시.html">
+                <span class="spot-name">우리낚시터</span>
+                <span class="spot-info"><span>[]</span> 조피볼락+숭어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_서산시_대호낚시터_차박_낚시.html">
+                <span class="spot-name">대호낚시터</span>
+                <span class="spot-info"><span>[]</span> 조피볼락+숭어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_서산시_백련낚시터_차박_낚시.html">
+                <span class="spot-name">백련낚시터</span>
+                <span class="spot-info"><span>[]</span> 조피볼락+숭어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_서산시_항구낚시터_차박_낚시.html">
+                <span class="spot-name">항구낚시터</span>
+                <span class="spot-info"><span>[]</span> 조피볼락+숭어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_홍성군_궁리해상낚시터(폐업)_차박_낚시.html">
+                <span class="spot-name">궁리해상낚시터(폐업)</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_홍성군_죽도해상낚시터(폐업)_차박_낚시.html">
+                <span class="spot-name">죽도해상낚시터(폐업)</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_예당저수지연안낚시터_차박_낚시.html">
+                <span class="spot-name">예당저수지연안낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_그린낚시터_차박_낚시.html">
+                <span class="spot-name">그린낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_연안낚시터_차박_낚시.html">
+                <span class="spot-name">연안낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_검은솔밭낚시터_차박_낚시.html">
+                <span class="spot-name">검은솔밭낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_낚시회관낚시터_차박_낚시.html">
+                <span class="spot-name">낚시회관낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_한믈낚시터_차박_낚시.html">
+                <span class="spot-name">한믈낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_목씨네낚시터_차박_낚시.html">
+                <span class="spot-name">목씨네낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_예당낚시터_차박_낚시.html">
+                <span class="spot-name">예당낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_인천낚시터_차박_낚시.html">
+                <span class="spot-name">인천낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_피쉬뱅크낚시터_차박_낚시.html">
+                <span class="spot-name">피쉬뱅크낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_무지개낚시터_차박_낚시.html">
+                <span class="spot-name">무지개낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_예산군_대양낚시터_차박_낚시.html">
+                <span class="spot-name">대양낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_쉼터좌대_차박_낚시.html">
+                <span class="spot-name">쉼터좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_삼형제_차박_낚시.html">
+                <span class="spot-name">삼형제</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_남용호좌대_차박_낚시.html">
+                <span class="spot-name">남용호좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_달빛좌대_차박_낚시.html">
+                <span class="spot-name">달빛좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_해마루_차박_낚시.html">
+                <span class="spot-name">해마루</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_인어좌대_차박_낚시.html">
+                <span class="spot-name">인어좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_영목수산좌대_차박_낚시.html">
+                <span class="spot-name">영목수산좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_토도수산_차박_낚시.html">
+                <span class="spot-name">토도수산</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_나암도_해상공원_낚시터_차박_낚시.html">
+                <span class="spot-name">나암도 해상공원 낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_어성_차박_낚시.html">
+                <span class="spot-name">어성</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_미조리_차박_낚시.html">
+                <span class="spot-name">미조리</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_대양수산_차박_낚시.html">
+                <span class="spot-name">대양수산</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_해인호좌대_차박_낚시.html">
+                <span class="spot-name">해인호좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_매일좌대_차박_낚시.html">
+                <span class="spot-name">매일좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_여정수산_차박_낚시.html">
+                <span class="spot-name">여정수산</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_순정좌대_차박_낚시.html">
+                <span class="spot-name">순정좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_무지개좌대_차박_낚시.html">
+                <span class="spot-name">무지개좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_킹콩좌대_차박_낚시.html">
+                <span class="spot-name">킹콩좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_수성호좌대_차박_낚시.html">
+                <span class="spot-name">수성호좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_신진좌대_차박_낚시.html">
+                <span class="spot-name">신진좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_대원호좌대_차박_낚시.html">
+                <span class="spot-name">대원호좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_타요좌대_차박_낚시.html">
+                <span class="spot-name">타요좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_태안군_땡큐좌대_차박_낚시.html">
+                <span class="spot-name">땡큐좌대</span>
+                <span class="spot-info"><span>[]</span> 우럭</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_해성2호좌대낚시터_차박_낚시.html">
+                <span class="spot-name">해성2호좌대낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_부흥3호좌대낚시터_차박_낚시.html">
+                <span class="spot-name">부흥3호좌대낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_미리내가두리낚시2호낚시터_차박_낚시.html">
+                <span class="spot-name">미리내가두리낚시2호낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_스카이좌대낚시터_차박_낚시.html">
+                <span class="spot-name">스카이좌대낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_와따좌대낚시터_차박_낚시.html">
+                <span class="spot-name">와따좌대낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_미리내가두리낚시터_차박_낚시.html">
+                <span class="spot-name">미리내가두리낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_돌고래좌대낚시터_차박_낚시.html">
+                <span class="spot-name">돌고래좌대낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_낚시타운좌대낚시터_차박_낚시.html">
+                <span class="spot-name">낚시타운좌대낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_부흥호좌대2낚시터_차박_낚시.html">
+                <span class="spot-name">부흥호좌대2낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_부흥호가두리낚시터_차박_낚시.html">
+                <span class="spot-name">부흥호가두리낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_훼미리호좌대낚시터_차박_낚시.html">
+                <span class="spot-name">훼미리호좌대낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청남도_당진시_아쿠아좌대낚시터_차박_낚시.html">
+                <span class="spot-name">아쿠아좌대낚시터</span>
+                <span class="spot-info"><span class='badge-free'>[무료주차]</span> 우럭 등</span>
+            </a>
+        </li>
+        </ul></div><div class="region-section"><div class="region-title">충청북도 (15곳)</div><ul class="spot-list">
+        <li class="spot-item">
+            <a href="충청북도_충주시_입석_차박_낚시.html">
+                <span class="spot-name">입석</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_충주시_제일_차박_낚시.html">
+                <span class="spot-name">제일</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어+뱀장어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_충주시_죠스실내낚시카페_차박_낚시.html">
+                <span class="spot-name">죠스실내낚시카페</span>
+                <span class="spot-info"><span>[]</span> 잉어+향어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_충주시_남산손맛_차박_낚시.html">
+                <span class="spot-name">남산손맛</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_충주시_실로암_차박_낚시.html">
+                <span class="spot-name">실로암</span>
+                <span class="spot-info"><span>[]</span> 붕어+잉어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_옥천군_대밖낚시터_차박_낚시.html">
+                <span class="spot-name">대밖낚시터</span>
+                <span class="spot-info"><span>[]</span> 기타 내수면어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_옥천군_군서낚시터(구,장령산)_차박_낚시.html">
+                <span class="spot-name">군서낚시터(구,장령산)</span>
+                <span class="spot-info"><span>[]</span> 붕어류</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_진천군_구수리_낚시터_차박_낚시.html">
+                <span class="spot-name">구수리 낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_음성군_삼성지낚시터_차박_낚시.html">
+                <span class="spot-name">삼성지낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_음성군_큰손낚시카페_차박_낚시.html">
+                <span class="spot-name">큰손낚시카페</span>
+                <span class="spot-info"><span>[혼합]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_음성군_삼성지낚시터_차박_낚시.html">
+                <span class="spot-name">삼성지낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_음성군_힐링낚시터_차박_낚시.html">
+                <span class="spot-name">힐링낚시터</span>
+                <span class="spot-info"><span>[혼합]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_음성군_삼성지낚시터_차박_낚시.html">
+                <span class="spot-name">삼성지낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_음성군_큰손낚시카페_차박_낚시.html">
+                <span class="spot-name">큰손낚시카페</span>
+                <span class="spot-info"><span>[혼합]</span> 붕어</span>
+            </a>
+        </li>
+        
+        <li class="spot-item">
+            <a href="충청북도_음성군_양덕낚시터_차박_낚시.html">
+                <span class="spot-name">양덕낚시터</span>
+                <span class="spot-info"><span>[]</span> 붕어</span>
+            </a>
+        </li>
+        </ul></div>
+        </div>
+        
+        <p style="text-align:center; margin-top:50px; color:#aaa; font-size:0.8rem;">
+            &copy; 2026 Fishing Map Project. All rights reserved.
+        </p>
+    </div>
+
+    <script>
+        function filterList() {
+            var input = document.getElementById('searchInput');
+            var filter = input.value.toUpperCase();
+            var sections = document.getElementsByClassName('region-section');
+            var foundAny = false;
+
+            for (var i = 0; i < sections.length; i++) {
+                var section = sections[i];
+                var items = section.getElementsByClassName('spot-item');
+                var sectionHasVisibleItems = false;
+
+                for (var j = 0; j < items.length; j++) {
+                    var item = items[j];
+                    var txtValue = item.textContent || item.innerText;
+                    if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                        item.style.display = "";
+                        sectionHasVisibleItems = true;
+                        foundAny = true;
+                    } else {
+                        item.style.display = "none";
+                    }
+                }
+                
+                // 해당 지역에 검색 결과가 하나도 없으면 지역 섹션 자체를 숨김
+                if (sectionHasVisibleItems) {
+                    section.style.display = "";
+                } else {
+                    section.style.display = "none";
+                }
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="경기도 안성시 붕어 낚시 추천. 주차비 , 화장실까지 373.0m 거리.">
+    
+    <title>연못 - 차박 & 낚시 명당 정보</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    
+    <style>
+        /* 모바일 친화적 디자인 */
+        body { font-family: 'Apple SD Gothic Neo', sans-serif; margin: 0; padding: 0; background-color: #f0f2f5; color: #333; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; background-color: white; box-shadow: 0 0 10px rgba(0,0,0,0.05); min-height: 100vh; }
+        
+        h1 { font-size: 1.5rem; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; word-break: keep-all; }
+        
+        .badges { margin: 15px 0; }
+        .badge { display: inline-block; padding: 6px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; color: white; margin-right: 5px; margin-bottom: 5px; }
+        .badge-park { background-color: #27ae60; }
+        .badge-toilet { background-color: #e67e22; }
+        .badge-fish { background-color: #3498db; }
+
+        .info-card { background: #f8f9fa; border-radius: 10px; padding: 20px; margin-bottom: 20px; border: 1px solid #e9ecef; }
+        .info-list { list-style: none; padding: 0; margin: 0; }
+        .info-list li { margin-bottom: 10px; padding-left: 20px; position: relative; }
+        .info-list li::before { content: "✔"; position: absolute; left: 0; color: #2ecc71; }
+
+        /* 지도 높이 설정 필수 */
+        #map { width: 100%; height: 350px; border-radius: 10px; margin-top: 20px; z-index: 1; border: 1px solid #ddd; }
+        
+        .cta-btn { display: block; width: 100%; text-align: center; background-color: #03C75A; color: white; padding: 15px 0; text-decoration: none; border-radius: 8px; font-weight: bold; margin-top: 20px; font-size: 1.1rem; box-sizing: border-box; }
+        
+        .ad-box { background: #eee; height: 100px; display: flex; align-items: center; justify-content: center; margin: 20px 0; color: #888; border-radius: 8px; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="ad-box">광고 영역 (상단)</div>
+
+    <h1>🎣 연못</h1>
+
+    <div class="badges">
+        <span class="badge badge-park">🚗 주차 m</span>
+        <span class="badge badge-toilet">🚽 화장실 373.0m</span>
+        <span class="badge badge-fish">🐟 붕어</span>
+    </div>
+
+    <div class="info-card">
+        <h3>📍 포인트 요약 정보</h3>
+        <ul class="info-list">
+            <li><strong>주소:</strong> 경기도 안성시 (저수지)</li>
+            <li><strong>주차장:</strong>  / <span style="color:#e74c3c"></span></li>
+            <li><strong>화장실:</strong> 죽산보건지소 (정시)</li>
+        </ul>
+        <p style="margin-top:15px; font-size:0.95rem; color:#555;">
+            이곳은 <strong>붕어</strong> 낚시를 즐기기 좋으며, 
+            주차장과 화장실이 가까워 <strong style="color:#2c3e50;">차박 및 캠핑 낚시</strong>에 적합한 포인트입니다.
+        </p>
+    </div>
+
+    <h3>🗺️ 위치 확인하기</h3>
+    <div id="map"></div>
+
+    <a href="https://map.naver.com/v5/search/연못" target="_blank" class="cta-btn">
+        네이버 지도로 길찾기 ▶
+    </a>
+
+    <div class="ad-box">광고 영역 (하단)</div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+<script>
+    // 1. 위도 경도 데이터 가져오기 (숫자로 변환 안전장치)
+    var lat = parseFloat("37.094849");
+    var lon = parseFloat("127.289617");
+    var name = "연못";
+
+    // 2. 좌표가 정상인지 확인 후 지도 생성
+    if (!isNaN(lat) && !isNaN(lon) && lat !== 0 && lon !== 0) {
+        var map = L.map('map').setView([lat, lon], 15);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        L.marker([lat, lon]).addTo(map)
+            .bindPopup("<b>" + name + "</b><br>낚시 포인트")
+            .openPopup();
+    } else {
+        // 좌표 오류 시 지도 영역에 안내 문구 표시
+        document.getElementById('map').innerHTML = 
+            '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#888;">지도를 불러올 수 없습니다 (좌표 정보 없음)</div>';
+    }
+</script>
+
+</body>
+</html>
